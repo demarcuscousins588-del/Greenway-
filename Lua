@@ -1,0 +1,25 @@
+--------------------------------------------------
+-- AUTO SCAN INVENTORY & RECOMMEND BEST ACCESSORIES
+-- (LOGIC ONLY / NON-EXPLOIT)
+--------------------------------------------------
+
+-- CHANGE THIS TO: "Strength", "Endurance", or "Fruit"
+local BuildType = "Strength"
+
+--------------------------------------------------
+-- EXAMPLE INVENTORY DATA
+-- (This represents what the game already knows)
+--------------------------------------------------
+
+local Inventory = {
+    {
+        Name = "Awakened Calamari",
+        Strength = 2100,
+        Endurance = 2025,
+        Fruit = 0
+    },
+    {
+        Name = "Beastly Belt",
+        Strength = 1800,
+        Endurance = 1500,
+        Fruit = 0
